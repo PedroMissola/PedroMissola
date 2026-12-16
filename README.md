@@ -1,87 +1,95 @@
+<div align="left">
+  <code>pedro.missola_</code> &nbsp;·&nbsp; <code>CAMPINAS, SP — BRASIL</code> &nbsp;·&nbsp; <a href="https://pedromissola.com.br"><strong>pedromissola.com.br ↗</strong></a>
+</div>
+
+# Pedro Escobar Missola
+
+<p align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=3200&pause=1200&color=CA3500&vCenter=true&width=640&height=28&lines=Full-Stack+Engineering+%C2%B7+Project+Management+%C2%B7+IT+Governance;Next.js%2C+TypeScript%2C+Python%2C+FastAPI%2C+PostgreSQL+%26+Redis;IFSP+(Dev)+%E2%86%92+FATEC+Campinas+(TI)+%E2%86%92+Google+PM" alt="Pedro Missola roles and stack" />
+</p>
+
+> Building software and organizing processes where **clean architecture** and **predictable delivery** go hand in hand.  
+> *"Every problem can be solved: find the root cause, pick the right tools, and do the work properly."*
+
+<p>
+  <a href="https://pedromissola.com.br">
+    <img src="https://img.shields.io/badge/PORTFOLIO-pedromissola.com.br-CA3500?style=flat-square&logo=vercel&logoColor=F7F6F2" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/pedromissola/">
+    <img src="https://img.shields.io/badge/LINKEDIN-pedromissola-252522?style=flat-square&logo=linkedin&logoColor=F7F6F2" alt="LinkedIn" />
+  </a>
+  <a href="mailto:missolapedro@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-missolapedro@gmail.com-252522?style=flat-square&logo=gmail&logoColor=F7F6F2" alt="Email" />
+  </a>
+  <a href="https://www.figma.com/@petter_">
+    <img src="https://img.shields.io/badge/FIGMA-@petter__-252522?style=flat-square&logo=figma&logoColor=F7F6F2" alt="Figma" />
+  </a>
+  <a href="https://discord.com/users/Petter1212">
+    <img src="https://img.shields.io/badge/DISCORD-Petter1212-252522?style=flat-square&logo=discord&logoColor=F7F6F2" alt="Discord" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=PedroMissola&style=flat-square&color=CA3500&label=VIEWS" alt="Profile Views" />
+</p>
+
+---
+
+### `01 // POSICIONAMENTO & CONTEXTO`
+
+My background combines **hands-on software development** with **structured project management**. Formed as an IT Technician at **IFSP**, currently studying **IT Management at FATEC Campinas**, and certified in **Google Project Management**, I apply engineering logic and clear governance to turn requirements into well-scoped, maintainable software.
+
+<details>
+  <summary><strong>Ler em Português (PT-BR)</strong></summary>
+  <br>
+  Minha base une <strong>desenvolvimento de software na prática</strong> e <strong>gestão estruturada de projetos</strong>. Formado como Técnico em Informática pelo <strong>IFSP</strong>, graduando em <strong>Gestão da TI na FATEC Campinas</strong> e certificado pelo <strong>Google Project Management</strong>, uso lógica de engenharia e governança clara para transformar requisitos em entregas reais e sustentáveis.
+</details>
+
+---
+
+### `02 // COMO EU TRABALHO`
+
 <table width="100%">
   <tr>
-    <td width="50%" valign="top">
-      <h1>Hello, I'm Pedro Missola</h1>
-      <p>A technology professional transitioning to a <strong>Project Manager</strong> role, complementing my <strong>Information Technology Management</strong> studies (Fatec) with a <strong>Google Professional Certificate in Project Management</strong>. With a strong foundation in Front-End Development (IT - <strong>IFSP</strong>), I am passionate about bridging the gap between technical execution and strategic project delivery.</p>
-      <details>
-        <summary>More about me...</summary>
-        <br>
-        <ul>
-          <li>Transitioning to a <strong>Project Manager</strong> role.</li>
-          <li>Studying <strong>Information Technology Management</strong> at Fatec.</li>
-          <li>Main focus: <strong>Agile Methodologies</strong>, <strong>IT Governance</strong>, Project delivery, and team leadership.</li>
-          <li>Intermediate English and Spanish.</li>
-        </ul>
-      </details>
-      <details>
-        <summary>Ler em Português</summary>
-        <br>
-        <h1>Olá, eu sou o Pedro Missola</h1>
-        <p>Profissional de tecnologia em transição para o cargo de <strong>Gerente de Projetos</strong>, complementando meus estudos em <strong>Gestão da Tecnologia da Informação</strong> (Fatec) com o <strong>Certificado Profissional em Gestão de Projetos do Google</strong>. Com uma base sólida em Desenvolvimento Front-End (Técnico em Informática - <strong>IFSP</strong>), sou apaixonado por conectar a execução técnica com a entrega estratégica de projetos.</p>
-        <ul>
-          <li>Em transição para o cargo de <strong>Gerente de Projetos</strong>.</li>
-          <li>Cursando <strong>Gestão da Tecnologia da Informação</strong> na Fatec.</li>
-          <li>Foco principal: <strong>Metodologias Ágeis</strong>, <strong>Governança de TI</strong>, Entrega de projetos e liderança de equipes.</li>
-          <li>Inglês e Espanhol intermediários.</li>
-        </ul>
-      </details>
+    <td width="33%" valign="top">
+      <p><code>02.1</code> <strong>Investigação & Entrega</strong></p>
+      <p>Gosto de destrinchar problemas reais em vez de repetir tarefas no automático. Investigo a causa raiz, defino o que precisa ser feito e acompanho até funcionar em produção.</p>
     </td>
-    <td width="50%" valign="top">
-      <img src="https://github-readme-stats.vercel.app/api?username=PedroMissola&show_icons=true&count_private=true&include_all_commits=true&bg_color=0a0a0a&title_color=f8fafc&text_color=e2e8f0&icon_color=2563eb&border_color=262626" alt="Estatísticas do GitHub de Pedro Missola" />
-      <img src="https://github-readme-stats.vercel.app/api/wakatime?username=PedroMissola&layout=compact&langs_count=10&bg_color=0a0a0a&title_color=f8fafc&text_color=e2e8f0&icon_color=2563eb&border_color=262626" alt="Estatísticas do Wakatime" />
+    <td width="33%" valign="top">
+      <p><code>02.2</code> <strong>Critério & Clareza</strong></p>
+      <p>Transparência no que funciona e no que travou, documentação que o time realmente lê e cuidado técnico em cada detalhe do código e da organização.</p>
+    </td>
+    <td width="34%" valign="top">
+      <p><code>02.3</code> <strong>Contexto Completo</strong></p>
+      <p>Entender o cenário antes de agir: saber como uma escolha de arquitetura, prazo ou escopo afeta quem desenvolve, quem opera e quem usa o sistema.</p>
     </td>
   </tr>
 </table>
 
-<div align="center" style="margin-top: 20px; margin-bottom: 20px;">
-  <img src="https://komarev.com/ghpvc/?username=PedroMissola&style=flat-square&color=2563eb" alt="Contador de Visitas no Perfil"/>
-  
-  <br>
+```mermaid
+flowchart LR
+    A["🔍 Causa Raiz & Escopo<br/>Requisitos · Riscos · Prioridades"] --> B["📐 Arquitetura & Fluxo<br/>Figma · Banco de Dados · Sprints"]
+    B --> C["⚙️ Construção<br/>Next.js · Python · Node · Redis"]
+    C --> D["✅ Qualidade & Entrega<br/>Testes · Code Review · CI/CD"]
+```
 
-  <a href="https://www.linkedin.com/in/pedromissola/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="mailto:missolapedro@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Gmail">
-  </a>
-  <a href="https://discord.com/users/Petter1212">
-    <img src="https://img.shields.io/badge/Discord-Petter1212-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord">
-  </a>
-  <a href="https://www.figma.com/@petter_">
-    <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma">
-  </a>
-  <a href="https://churchment.vercel.app/">
-    <img src="https://img.shields.io/badge/Churchment_App-FF7043?style=flat-square&logo=vercel&logoColor=white" alt="Website">
-  </a>
-</div>
+---
 
-<h2>My Tech Stack</h2>
+### `03 // STACK & ARQUITETURA`
 
-<div align="center">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React">
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
-  <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML">
-  <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS">
-  <img src="https://img.shields.io/badge/SASS-CC6699?style=flat-square&logo=sass&logoColor=white" alt="SASS">
-  <img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="TailwindCSS">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js">
-  <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C">
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase">
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB">
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" alt="Nginx">
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma">
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white" alt="VS Code">
-  <img src="https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white" alt="Jest">
-</div>
+| Domínio | Tecnologias, Ferramentas & Práticas |
+| :--- | :--- |
+| **`ENGENHARIA & UI`** | ![TypeScript](https://img.shields.io/badge/TypeScript-252522?style=flat-square&logo=typescript&logoColor=F7F6F2) ![JavaScript](https://img.shields.io/badge/JavaScript-252522?style=flat-square&logo=javascript&logoColor=F7F6F2) ![Next.js](https://img.shields.io/badge/Next.js-252522?style=flat-square&logo=nextdotjs&logoColor=F7F6F2) ![React](https://img.shields.io/badge/React-252522?style=flat-square&logo=react&logoColor=F7F6F2) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-252522?style=flat-square&logo=tailwindcss&logoColor=F7F6F2) ![Figma](https://img.shields.io/badge/Figma-252522?style=flat-square&logo=figma&logoColor=F7F6F2) |
+| **`BACKEND, DADOS & INFRA`** | ![Node.js](https://img.shields.io/badge/Node.js-252522?style=flat-square&logo=nodedotjs&logoColor=F7F6F2) ![Python](https://img.shields.io/badge/Python-252522?style=flat-square&logo=python&logoColor=F7F6F2) ![FastAPI](https://img.shields.io/badge/FastAPI-252522?style=flat-square&logo=fastapi&logoColor=F7F6F2) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-252522?style=flat-square&logo=postgresql&logoColor=F7F6F2) ![Prisma](https://img.shields.io/badge/Prisma-252522?style=flat-square&logo=prisma&logoColor=F7F6F2) ![Redis](https://img.shields.io/badge/Redis-252522?style=flat-square&logo=redis&logoColor=F7F6F2) ![Docker](https://img.shields.io/badge/Docker-252522?style=flat-square&logo=docker&logoColor=F7F6F2) ![Nginx](https://img.shields.io/badge/Nginx-252522?style=flat-square&logo=nginx&logoColor=F7F6F2) |
+| **`PMO, GESTÃO & FLUXO`** | ![Scrum & Kanban](https://img.shields.io/badge/Scrum_%26_Kanban-CA3500?style=flat-square) ![IT Governance](https://img.shields.io/badge/IT_Governance-CA3500?style=flat-square) ![Risk & Scope](https://img.shields.io/badge/Risk_%26_Scope-CA3500?style=flat-square) ![Root Cause](https://img.shields.io/badge/Root_Cause_Analysis-252522?style=flat-square) ![CI/CD](https://img.shields.io/badge/Git_%26_CI/CD-252522?style=flat-square&logo=git&logoColor=F7F6F2) ![Jest](https://img.shields.io/badge/Jest-252522?style=flat-square&logo=jest&logoColor=F7F6F2) |
+
+---
+
+### `04 // ESTUDOS DE CASO & REPOSITÓRIOS`
+
+| Projeto | Papel & Contexto | Stack Principal | Link |
+| :--- | :--- | :--- | :--- |
+| **Portfólio Editorial & CMS** | Arquitetura Full-Stack otimizada para rodar em 512 MB de RAM com Lazy Prisma Proxy, cache Redis mTLS e painel CMS próprio. | `Next.js 16` · `TypeScript` · `PostgreSQL` · `Redis` | [pedromissola.com.br ↗](https://pedromissola.com.br) |
+| **Focusio** | Organizador de estudos feito para pessoas com TDAH (TCC IFSP): conduzi o levantamento de requisitos, liderança técnica e back-end. | `JavaScript` · `Node.js` · `Requisitos` | [Estudo de Caso ↗](https://pedromissola.com.br/projetos/focusio) |
+| **Inventory Flow** | Controle de estoque e fluxos internos conduzido com Scrum, planejamento de sprints e documentação funcional. | `Scrum` · `Processos` · `SQL` | [Estudo de Caso ↗](https://pedromissola.com.br/projetos/inventory-flow) |
+| **IND TEC / Grupo MAS** | Sites e landing pages voltados para captação de clientes locais, do protótipo no Figma ao deploy automatizado. | `Next.js` · `Tailwind CSS` · `Figma` | [indtec.com.br ↗](https://indtec.com.br) |
 
 <br>
 
@@ -89,31 +97,148 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/PedroMissola/grinmorio">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=PedroMissola&repo=grinmorio&show_owner=true&bg_color=0a0a0a&title_color=f8fafc&text_color=e2e8f0&icon_color=2563eb&border_color=262626" alt="Grinmorio" />
+        <picture>
+          <source
+            media="(prefers-color-scheme: dark)"
+            srcset="https://github-readme-stats.vercel.app/api/pin/?username=PedroMissola&repo=grinmorio&show_owner=true&bg_color=18181b&title_color=fafafa&text_color=a1a1aa&icon_color=CA3500&border_color=27272a"
+          />
+          <img
+            src="https://github-readme-stats.vercel.app/api/pin/?username=PedroMissola&repo=grinmorio&show_owner=true&bg_color=FFFFFF&title_color=252522&text_color=686866&icon_color=CA3500&border_color=E4E1DB"
+            alt="Grinmorio"
+            width="100%"
+          />
+        </picture>
       </a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/PedroMissola/Weather-analysis-engine">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=PedroMissola&repo=Weather-analysis-engine&show_owner=true&bg_color=0a0a0a&title_color=f8fafc&text_color=e2e8f0&icon_color=2563eb&border_color=262626" alt="Weather Analysis Engine" />
+        <picture>
+          <source
+            media="(prefers-color-scheme: dark)"
+            srcset="https://github-readme-stats.vercel.app/api/pin/?username=PedroMissola&repo=Weather-analysis-engine&show_owner=true&bg_color=18181b&title_color=fafafa&text_color=a1a1aa&icon_color=CA3500&border_color=27272a"
+          />
+          <img
+            src="https://github-readme-stats.vercel.app/api/pin/?username=PedroMissola&repo=Weather-analysis-engine&show_owner=true&bg_color=FFFFFF&title_color=252522&text_color=686866&icon_color=CA3500&border_color=E4E1DB"
+            alt="Weather Analysis Engine"
+            width="100%"
+          />
+        </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/PedroMissola/gestao-escolar_api">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=PedroMissola&repo=gestao-escolar_api&show_owner=true&bg_color=0a0a0a&title_color=f8fafc&text_color=e2e8f0&icon_color=2563eb&border_color=262626" alt="Gestão Escolar API" />
+        <picture>
+          <source
+            media="(prefers-color-scheme: dark)"
+            srcset="https://github-readme-stats.vercel.app/api/pin/?username=PedroMissola&repo=gestao-escolar_api&show_owner=true&bg_color=18181b&title_color=fafafa&text_color=a1a1aa&icon_color=CA3500&border_color=27272a"
+          />
+          <img
+            src="https://github-readme-stats.vercel.app/api/pin/?username=PedroMissola&repo=gestao-escolar_api&show_owner=true&bg_color=FFFFFF&title_color=252522&text_color=686866&icon_color=CA3500&border_color=E4E1DB"
+            alt="Gestão Escolar API"
+            width="100%"
+          />
+        </picture>
       </a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/PedroMissola/analisador_relatorios">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=PedroMissola&repo=analisador_relatorios&show_owner=true&bg_color=0a0a0a&title_color=f8fafc&text_color=e2e8f0&icon_color=2563eb&border_color=262626" alt="Analisador de Relatórios" />
+        <picture>
+          <source
+            media="(prefers-color-scheme: dark)"
+            srcset="https://github-readme-stats.vercel.app/api/pin/?username=PedroMissola&repo=analisador_relatorios&show_owner=true&bg_color=18181b&title_color=fafafa&text_color=a1a1aa&icon_color=CA3500&border_color=27272a"
+          />
+          <img
+            src="https://github-readme-stats.vercel.app/api/pin/?username=PedroMissola&repo=analisador_relatorios&show_owner=true&bg_color=FFFFFF&title_color=252522&text_color=686866&icon_color=CA3500&border_color=E4E1DB"
+            alt="Analisador de Relatórios"
+            width="100%"
+          />
+        </picture>
       </a>
     </td>
   </tr>
 </table>
 
-<h2>My Recent Activity & Wakatime</h2>
+---
 
-<div align="center" style="margin-top: 20px;">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=PedroMissola&bg_color=0a0a0a&line=2563eb&color=e2e8f0&point=f8fafc&hide_border=true&area=true" alt="Gráfico de Atividade de Contribuição" />
+### `05 // TRAJETÓRIA EM SÍNTESE`
+
+| Período | Atuação / Formação | Organização | Foco |
+| :--- | :--- | :--- | :--- |
+| `2025 – Atual` | **Controle de Qualidade (IQC)** | **Samsung Brasil (Campinas)** | Inspeção técnica, rotina 5S, indicadores e priorização diária |
+| `2025 – Atual` | **Desenvolvedor Web & PM Freelance** | **IND TEC / Grupo MAS** | Arquitetura front-end, UI/UX e entregas contínuas |
+| `2025 – 2028` | **Gestão da Tecnologia da Informação** | **FATEC Campinas** | Governança de TI, processos, gestão de equipes e negócios |
+| `2026` | **Project Management & Cloud Capacita+** | **Google / Coursera** | Scrum, Kanban, gestão de riscos, escopo e computação em nuvem |
+| `2023 – 2024` | **Técnico em Informática** | **IFSP** | Algoritmos, engenharia de software, bancos de dados e redes |
+| `Contínuo` | **Líder de Multimídia & Audiovisual** | **Igreja do Nazareno Country Ville** | Coordenação de equipe voluntária, operação ao vivo e automações |
+
+---
+
+### `06 // TELEMETRIA & ATIVIDADE`
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <picture>
+        <source
+          media="(prefers-color-scheme: dark)"
+          srcset="https://github-readme-stats.vercel.app/api?username=PedroMissola&show_icons=true&count_private=true&include_all_commits=true&bg_color=18181b&title_color=fafafa&text_color=a1a1aa&icon_color=CA3500&border_color=27272a"
+        />
+        <img
+          src="https://github-readme-stats.vercel.app/api?username=PedroMissola&show_icons=true&count_private=true&include_all_commits=true&bg_color=FFFFFF&title_color=252522&text_color=686866&icon_color=CA3500&border_color=E4E1DB"
+          alt="Pedro Missola GitHub Stats"
+          width="100%"
+        />
+      </picture>
+    </td>
+    <td width="50%" valign="top">
+      <picture>
+        <source
+          media="(prefers-color-scheme: dark)"
+          srcset="https://github-readme-stats.vercel.app/api/wakatime?username=PedroMissola&layout=compact&langs_count=8&bg_color=18181b&title_color=fafafa&text_color=a1a1aa&icon_color=CA3500&border_color=27272a"
+        />
+        <img
+          src="https://github-readme-stats.vercel.app/api/wakatime?username=PedroMissola&layout=compact&langs_count=8&bg_color=FFFFFF&title_color=252522&text_color=686866&icon_color=CA3500&border_color=E4E1DB"
+          alt="Pedro Missola WakaTime Stats"
+          width="100%"
+        />
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <picture>
+        <source
+          media="(prefers-color-scheme: dark)"
+          srcset="https://streak-stats.demolab.com?user=PedroMissola&background=18181b&border=27272a&stroke=27272a&ring=CA3500&fire=CA3500&currStreakNum=fafafa&sideNums=fafafa&currStreakLabel=CA3500&sideLabels=a1a1aa&dates=a1a1aa"
+        />
+        <img
+          src="https://streak-stats.demolab.com?user=PedroMissola&background=FFFFFF&border=E4E1DB&stroke=E4E1DB&ring=CA3500&fire=CA3500&currStreakNum=252522&sideNums=252522&currStreakLabel=CA3500&sideLabels=686866&dates=686866"
+          alt="Pedro Missola GitHub Streak"
+          width="65%"
+        />
+      </picture>
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://github-readme-activity-graph.vercel.app/graph?username=PedroMissola&bg_color=09090b&color=fafafa&line=CA3500&point=fafafa&area=true&area_color=CA3500&hide_border=true"
+    />
+    <img
+      src="https://github-readme-activity-graph.vercel.app/graph?username=PedroMissola&bg_color=F7F6F2&color=252522&line=CA3500&point=252522&area=true&area_color=CA3500&hide_border=true"
+      alt="Gráfico de Atividade de Contribuição"
+      width="100%"
+    />
+  </picture>
+</div>
+
+---
+
+<div align="center">
+  <sub><code>pedro.missola_</code> · <em>"O conhecimento não serve para acumular respostas, mas para aprender a olhar o que ninguém mais enxerga."</em></sub>
 </div>
